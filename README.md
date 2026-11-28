@@ -1,16 +1,20 @@
-## Hi there 👋
+### Welcome! I'm Júlia!
+<hr>
 
-<!--
-**juliabarretoux/juliabarretoux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" height="170" alt="gif" src="https://c.tenor.com/hUYB0lAeV9UAAAAM/wall-e-come-sit.gif">
 
-Here are some ideas to get you started:
+- 👀 UI/UX designer
+- 🎮 Game Developer
+- 🎨 Love art 
+- 🎓 Computing Systems
+- ✌ Open to collaborate on projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<hr>
+
+ 
+<div> <h2>Let's talk?</h2>
+  <br>
+  <a href="https://www.linkedin.com/in/júlia-barreto-92529718b/](https://www.linkedin.com/in/julia-barreto/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
+ 
+
