@@ -12,6 +12,6 @@
 
 <div> <h2>Let's talk?</h2>
   <br>
-  <a href=["https://www.linkedin.com/in/júlia-barreto-92529718b/](https://www.linkedin.com/in/julia-barreto/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
+  <a href="https://www.linkedin.com/in/julia-barreto/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
  
 
